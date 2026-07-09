@@ -1,0 +1,5 @@
+Initialization: Process started.
+Status: Fetching user metrics.
+Processed User 101: Nihal (Admin)
+Processed User 101: Rahul (Manager)
+Processed User 101: Suresh (Devloper)
